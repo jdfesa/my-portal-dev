@@ -43,6 +43,30 @@ export const bookmarksData = {
       url: "https://caniuse.com",
       description: "Web feature compatibility across browsers",
       icon: <Globe size={20} />
+    },
+    {
+      title: "Roadmap.sh",
+      url: "https://roadmap.sh",
+      description: "Step-by-step guides and paths to learn technologies",
+      icon: <GraduationCap size={20} />
+    },
+    {
+      title: "Dev.to",
+      url: "https://dev.to",
+      description: "Social network and community for software developers",
+      icon: <Users size={20} />
+    },
+    {
+      title: "Regex101",
+      url: "https://regex101.com",
+      description: "Regular expression tester and explanation tool",
+      icon: <Terminal size={20} />
+    },
+    {
+      title: "CodePen",
+      url: "https://codepen.io",
+      description: "Online code editor and front-end environment",
+      icon: <Zap size={20} />
     }
   ],
   tools: [
